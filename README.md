@@ -169,7 +169,7 @@ Le rapport de couverture se trouve dans `backend/target/site/jacoco/index.html`.
 
 - Swagger UI : `/swagger-ui.html` (en local : http://localhost:8080/swagger-ui.html).
 - Spécification OpenAPI 3 : `docs/openapi.yaml`, importable dans Postman (**Import → File**).
-- Diagrammes UML (cas d'utilisation, classes, séquences) : `docs/UML.md`.
+- Diagrammes UML : voir la section « Diagrammes UML » ci-dessous.
 
 Résumé des routes :
 
@@ -187,7 +187,33 @@ Résumé des routes :
 | `/api/health` | Vérification de santé | Public |
 
 ---
+## Diagrammes UML
 
+### Cas d'utilisation
+![Diagramme de cas d'utilisation](docs/uml/cas-utilisation.png)
+
+### Classes
+![Diagramme de classes](docs/uml/classes.png)
+
+### Séquence : réservation et paiement
+![Diagramme de séquence de la réservation et du paiement](docs/uml/sequence-paiement.png)
+
+### Séquence : SOS
+![Diagramme de séquence du SOS](docs/uml/sequence-sos.png)
+
+### Séquence : validation d'un profil professionnel
+![Diagramme de séquence de la validation d'un profil](docs/uml/sequence-validation.png)
+
+### Séquence : avis d'un patient
+![Diagramme de séquence des avis](docs/uml/sequence-avis.png)
+
+### Séquence : suppression d'un professionnel
+![Diagramme de séquence de la suppression d'un professionnel](docs/uml/sequence-suppression.png)
+
+### Séquence : connexion (JWT)
+![Diagramme de séquence de la connexion](docs/uml/sequence-connexion.png)
+
+---
 ## Déploiement
 
 | Élément | Service | Réglages |
