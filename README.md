@@ -168,7 +168,7 @@ Le rapport de couverture se trouve dans `backend/target/site/jacoco/index.html`.
 ## Documentation de l'API
 
 - Swagger UI : `/swagger-ui.html` (en local : http://localhost:8080/swagger-ui.html).
-- Spécification OpenAPI 3 : `docs/openapi.yaml`, importable dans Postman (**Import → File**).
+- Spécification OpenAPI 3 : `docs/openapi.json`, importable dans Postman (**Import → File**).
 - Diagrammes UML : voir la section « Diagrammes UML » ci-dessous.
 
 Résumé des routes :
