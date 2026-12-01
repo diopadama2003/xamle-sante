@@ -189,29 +189,23 @@ Résumé des routes :
 ---
 ## Diagrammes UML
 
-### Cas d'utilisation
-![Diagramme de cas d'utilisation](docs/uml/cas-utilisation.png)
+Les diagrammes sont dans le dossier `docs/uml`.
 
-### Classes
-![Diagramme de classes](docs/uml/classes.png)
+### Spécification
+![Cas d'utilisation](docs/uml/01-cas-utilisation.png)
+![Séquence : réservation et paiement](docs/uml/02-sequence-reservation-paiement.png)
+![Séquence : SOS](docs/uml/03-sequence-sos.png)
+![Activités : réservation et paiement](docs/uml/04-activites-reservation-paiement.png)
+![Activités : SOS](docs/uml/05-activites-sos.png)
+![États : rendez-vous](docs/uml/06-etats-rendez-vous.png)
+![États : profil et signalement](docs/uml/07-etats-profil-signalement.png)
 
-### Séquence : réservation et paiement
-![Diagramme de séquence de la réservation et du paiement](docs/uml/sequence-paiement.png)
-
-### Séquence : SOS
-![Diagramme de séquence du SOS](docs/uml/sequence-sos.png)
-
-### Séquence : validation d'un profil professionnel
-![Diagramme de séquence de la validation d'un profil](docs/uml/sequence-validation.png)
-
-### Séquence : avis d'un patient
-![Diagramme de séquence des avis](docs/uml/sequence-avis.png)
-
-### Séquence : suppression d'un professionnel
-![Diagramme de séquence de la suppression d'un professionnel](docs/uml/sequence-suppression.png)
-
-### Séquence : connexion (JWT)
-![Diagramme de séquence de la connexion](docs/uml/sequence-connexion.png)
+### Conception
+![Composants](docs/uml/08-composants.png)
+![Paquetages](docs/uml/09-paquetages.png)
+![Déploiement](docs/uml/10-deploiement.png)
+![Classes](docs/uml/11-classes.png)
+![Objets](docs/uml/12-objets.png)
 
 ---
 ## Déploiement
